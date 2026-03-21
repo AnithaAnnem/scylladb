@@ -1,0 +1,12 @@
+[master]
+
+[slave]
+
+[scylladb]
+localhost
+
+[scylladb_cluster:children]
+mysql
+
+[scylladb_cluster:vars]
+ansible_user=ubuntu
